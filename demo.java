@@ -1,5 +1,13 @@
-public class demo {
-    public static void main(String[] args) {
-        System.out.println("Hello World");
+public class demo
+{
+    void display()
+    {
+        System.out.println("Welcome");
+    }
+
+    public static void main(String[] args)
+    {
+        demo obj = new demo();
+        obj.display();
     }
 }
